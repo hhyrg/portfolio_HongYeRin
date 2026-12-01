@@ -1,0 +1,7 @@
+# 헬퍼는 업로드 제외
+helpers/        
+
+# Mac OS용 설정 파일 업로드 제외
+.DS_Store
+# PDF 자료는 업로드 제외
+*.pdf
